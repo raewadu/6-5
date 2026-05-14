@@ -5,11 +5,11 @@ export const useProductQuery = () => {
 		queryKey: ['products'],
 		queryFn: async () => {
 			const { data } = await $mainApi.get('/products');
-			return data;
+			return data.data;
 		},
 	});
-};
-return {
-	data,
-	isPending,
+	return {
+		data,
+		isPending,
+	};
 };

@@ -2,7 +2,7 @@ import React from 'react';
 import { useProductQuery } from '../store/products-query';
 
 const Products = () => {
-	const { data, isPending } = useProductQuery;
+	const { data, isPending } = useProductQuery();
 	if (isPending) return <div>Loading...</div>;
 	return (
 		<div>
